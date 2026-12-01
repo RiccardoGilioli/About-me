@@ -2,8 +2,6 @@
 
 I'm a master's student in Quantitative Economic Methods at Ca' Foscari University of Venice, where I'm also in the International College honours programme. Before that I did a BA in Philosophy, International and Economic Studies, with a minor in Data, Information and Society.
 
-Most of my work so far looks at Italy through economic complexity and the product space, and at how regional economies are put together. I work mainly in R, and in QGIS when there are maps involved.
-
 ## What's here
 
 - [italy-product-space](https://github.com/RiccardoGilioli/italy-product-space): where Italy sits in the product space, and why moving into "related" products may not make it more central. I presented this paper at ICUR 2025 at the University of Warwick.
@@ -13,5 +11,3 @@ Most of my work so far looks at Italy through economic complexity and the produc
 - [political-leaning-europe-1946-2022](https://github.com/RiccardoGilioli/political-leaning-europe-1946-2022): how European parliaments have moved on the left-right scale since 1946.
 
 Away from data, I co-founded Polis Venezia Social Hub and I have led project management at FuturaVenezia, a student association in Venice.
-
-The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/riccardo-gilioli-43868825a/).
