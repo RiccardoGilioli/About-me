@@ -1,6 +1,6 @@
 # Hi, I'm Riccardo
 
-I'm a master's student in Quantitative Economic Methods at Ca' Foscari University of Venice, where I'm also in the International College honours programme. Before that I did a BA in Philosophy, International and Economic Studies, with a minor in Data, Information and Society.
+I'm a master's student in Quantitative Economic Methods at Ca' Foscari University of Venice, where I'm also in the International College honours programme. Before that I did a BA in Philosophy, International and Economic Studies, with a minor in Data, Information and Society. 
 
 ## What's here
 
@@ -10,4 +10,3 @@ I'm a master's student in Quantitative Economic Methods at Ca' Foscari Universit
 - [geography-of-pnrr](https://github.com/RiccardoGilioli/geography-of-pnrr): how the money from Italy's recovery plan is spread across provinces.
 - [political-leaning-europe-1946-2022](https://github.com/RiccardoGilioli/political-leaning-europe-1946-2022): how European parliaments have moved on the left-right scale since 1946.
 
-Away from data, I co-founded Polis Venezia Social Hub and I have led project management at FuturaVenezia, a student association in Venice.
